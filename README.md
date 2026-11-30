@@ -1,4 +1,4 @@
-# Painel de Vendas · E-commerce — React + Power BI
+# Painel de Vendas · E-commerce: React + Power BI
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)
@@ -9,7 +9,7 @@ Projeto de portfólio de **análise de dados de ponta a ponta** para um e-commer
 geração do dataset em Python, modelagem dimensional, medidas DAX no **Power BI** e um **dashboard web em React**
 que aplica as mesmas regras de negócio no navegador.
 
-**🔗 Demo ao vivo:** https://jvcsampaio.github.io/ecommerce-analytics-react-powerbi/
+**Demo ao vivo:** https://jvcsampaio.github.io/ecommerce-analytics-react-powerbi/
 
 [![Validação](https://github.com/JVCSampaio/ecommerce-analytics-react-powerbi/actions/workflows/ci.yml/badge.svg)](https://github.com/JVCSampaio/ecommerce-analytics-react-powerbi/actions/workflows/ci.yml)
 
@@ -26,7 +26,7 @@ Os dados são sintéticos: os resultados ilustram a análise de um cenário de v
 | Camada | O que faz | Onde |
 |---|---|---|
 | **Dados** | Gera ~30 mil pedidos (jan/2024 → dez/2025) com sazonalidade real do varejo: Black Friday, Natal, Dia das Mães, crescimento ano a ano, migração para App e Pix | `scripts/gerar_dados.py` → `data/*.csv` |
-| **Power BI** | Modelo estrela com 4 dimensões, 17 medidas DAX (inteligência de tempo, margens, logística) e relatório de 2 páginas — tudo em **PBIP/TMDL** (texto, versionável no Git) | `powerbi/` |
+| **Power BI** | Modelo estrela com 4 dimensões, 17 medidas DAX (inteligência de tempo, margens, logística) e relatório de 2 páginas, tudo em **PBIP/TMDL** (texto, versionável no Git) | `powerbi/` |
 | **React** | Dashboard interativo com filtros, KPIs com variação vs ano anterior, comparativo mensal, mix de canais/pagamentos e ranking de produtos; tema claro/escuro | `web/` |
 | **Deploy** | Build estático do React publicado no GitHub Pages direto da pasta `docs/` | `docs/` |
 
@@ -83,8 +83,8 @@ Lista completa em [`fato_vendas.tmdl`](powerbi/VendasEcommerce.SemanticModel/def
 | Indicador | Resultado |
 |---|---|
 | Receita líquida | **R$ 4,38 mi**, +22,6% |
-| Ticket médio | R$ 284,44, +1,2% — crescimento veio de volume, não de preço |
-| Margem bruta | 34,7%, −0,9 p.p. — desconto médio subiu de 6,7% para 7,3% (mais Pix) e Eletrônicos, de margem menor, ganhou peso no mix |
+| Ticket médio | R$ 284,44, +1,2%: o crescimento veio do volume de pedidos |
+| Margem bruta | 34,7%, −0,9 p.p.: o desconto médio subiu de 6,7% para 7,3% (mais Pix) e Eletrônicos, de margem menor, ganhou peso no mix |
 | Black Friday | o dia de maior receita do ano, ~4× a média diária |
 | Canais | App ganhou **+6,7 p.p.** de participação na receita |
 | Pagamentos | Pix ganhou **+11,6 p.p.** (desconto de 5% no Pix) |
