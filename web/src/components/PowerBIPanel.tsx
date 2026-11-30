@@ -47,7 +47,7 @@ export function PowerBIPanel() {
     return (
       <Painel titulo="Relatório Power BI" subtitulo="Publicado no Power BI Service e incorporado nesta página">
         <div className="embed">
-          <iframe title="Relatório Power BI — Vendas E-commerce" src={EMBED_URL} allowFullScreen />
+          <iframe title="Relatório Power BI: Vendas E-commerce" src={EMBED_URL} allowFullScreen />
         </div>
       </Painel>
     )
@@ -64,9 +64,10 @@ export function PowerBIPanel() {
             Clone o repositório e abra <code>powerbi/VendasEcommerce.pbip</code> no Power BI Desktop.
           </li>
           <li>
-            Clique em <strong>Atualizar</strong> — o modelo baixa os CSVs da pasta <code>data/</code> direto do GitHub
+            Clique em <strong>Atualizar</strong>: o modelo baixa os CSVs da pasta <code>data/</code> direto do GitHub
             (acesso anônimo).
           </li>
+          {/* EXCEPTION to noise-scan/arrow-glyph: menu paths in prose ("Exibir → Temas"), not controls. */}
           <li>
             Opcional: <strong>Exibir → Temas → Procurar temas</strong> e escolha <code>powerbi/tema/TemaVendas.json</code>{' '}
             para usar a mesma paleta deste site.
